@@ -1,0 +1,9 @@
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\bin\Debug\Becas_3196323.exe.config
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\bin\Debug\Becas_3196323.exe
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\bin\Debug\Becas_3196323.pdb
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\obj\Debug\Becas_3196323.csproj.AssemblyReference.cache
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\obj\Debug\Becas_3196323.Properties.Resources.resources
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\obj\Debug\Becas_3196323.csproj.GenerateResource.cache
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\obj\Debug\Becas_3196323.csproj.CoreCompileInputs.cache
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\obj\Debug\Becas_3196323.exe
+C:\xampp\htdocs\FormulariosConectadosBaseDatos\Becas_3196323\Becas_3196323\obj\Debug\Becas_3196323.pdb
